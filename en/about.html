@@ -312,6 +312,27 @@
   .logistics-photo{overflow:hidden;height:100%;}
   .logistics-photo img,.logistics-photo video{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;}
 
+  /* SUBVENCIONES */
+  .grants{
+    padding:110px 0;
+    background-color:var(--cream);
+    background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px);
+    background-size:25% 100%;
+  }
+  .grants-head{max-width:640px;margin-bottom:44px;}
+  .grants-head h2{margin-top:14px;font-size:clamp(26px,3.6vw,36px);}
+  .grants-head p{margin-top:16px;font-size:15.5px;line-height:1.6;color:var(--ink-soft);}
+  .grants-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .grant{background:var(--cream);border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;min-width:0;}
+  .grant-poster{display:block;aspect-ratio:1200/849;background:#fff;border-bottom:1px solid var(--line);}
+  .grant-poster img{display:block;width:100%;height:100%;object-fit:contain;}
+  .grant-body{padding:28px;}
+  .grant h3{font-size:18px;line-height:1.3;}
+  .grant-amount{margin:14px 0 16px;font-size:24px;color:var(--red);}
+  .grant p{margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-soft);}
+  .grant p + p{margin-top:10px;}
+  @media (max-width:880px){ .grants{padding:80px 0;} .grants-grid{grid-template-columns:1fr;} }
+
   /* CERT LOGOS (footer + placeholder) */
   .foot-certs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;}
   .foot-certs img{height:42px;width:auto;object-fit:contain;filter:grayscale(1) opacity(0.75);}
@@ -544,6 +565,51 @@
           <source src="../flotapropia.mp4" type="video/mp4">
         </video>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="grants" id="grants">
+  <div class="wrap">
+    <div class="grants-head reveal">
+      <span class="eyebrow">Grants</span>
+      <h2>Publicly supported projects.</h2>
+      <p>Rocheltex, S.L. has received public funding for the following projects.</p>
+    </div>
+    <div class="grants-grid">
+      <article class="grant reveal">
+        <a class="grant-poster" href="../img/subvenciones/conselleria-innovacion.jpg" target="_blank" rel="noopener" aria-label="View full poster: Inversiones Rocheltex 2023">
+          <img src="../img/subvenciones/conselleria-innovacion.jpg" alt="Logo of the Generalitat Valenciana, Regional Ministry of Innovation, Industry, Trade and Tourism" width="1323" height="706" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>Inversiones Rocheltex 2023</h3>
+          <div class="grant-amount num">€200,000</div>
+          <p>Rocheltex, S.L. has received a grant of €200,000 to carry out this project under the 2023 call «Ayudas de la sexta fase de Implantación del Plan Estratégico de la Industria Valenciana», which supports the competitiveness and sustainability of industrial SMEs in the Valencian Community. Call issued by the Regional Ministry of Innovation, Industry, Trade and Tourism.</p>
+          <p>Resolution of 7 July 2023 of the Director General for Industry, Energy and Mines (DOGV no. 9636, 11.07.2023).</p>
+        </div>
+      </article>
+      <article class="grant reveal">
+        <a class="grant-poster" href="../img/subvenciones/solar-nextgeneration.webp" target="_blank" rel="noopener" aria-label="View full poster: Solar installation for self-consumption">
+          <img src="../img/subvenciones/solar-nextgeneration.webp" alt="Poster of the solar installation project, funded by the European Union, NextGenerationEU, under the Recovery, Transformation and Resilience Plan" width="1200" height="849" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>Solar installation for self-consumption</h3>
+          <div class="grant-amount num">€155,574</div>
+          <p>Solar installation connected to the plant’s internal grid, under the incentive programme for self-consumption and storage with renewable energy sources (Royal Decree 477/2021), within the Recovery, Transformation and Resilience Plan, funded by the European Union – NextGenerationEU.</p>
+          <p>Component C7.I1. Total investment: €388,935.</p>
+        </div>
+      </article>
+      <article class="grant reveal">
+        <a class="grant-poster" href="../img/subvenciones/digitaliza-cv-2024.webp" target="_blank" rel="noopener" aria-label="View full poster: ERP system implementation">
+          <img src="../img/subvenciones/digitaliza-cv-2024.webp" alt="Poster of the DIGITALIZA-CV project, supported by IVACE and funded by the European Union" width="1200" height="849" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>ERP system implementation</h3>
+          <div class="grant-amount num">€15,074.91</div>
+          <p>Plan to implement an ERP system aimed at entering the international market of the automotive sector. Carried out with the support of the Valencian Institute of Business Competitiveness (IVACE), under the DIGITALIZA-CV programme for SME digitalisation projects 2024.</p>
+          <p>Co-financed by ERDF funds, under the ERDF Operational Programme of the Valencian Community 2021-2027.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>

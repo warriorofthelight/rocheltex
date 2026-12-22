@@ -312,6 +312,27 @@
   .logistics-photo{overflow:hidden;height:100%;}
   .logistics-photo img,.logistics-photo video{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;}
 
+  /* SUBVENCIONES */
+  .grants{
+    padding:110px 0;
+    background-color:var(--cream);
+    background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px);
+    background-size:25% 100%;
+  }
+  .grants-head{max-width:640px;margin-bottom:44px;}
+  .grants-head h2{margin-top:14px;font-size:clamp(26px,3.6vw,36px);}
+  .grants-head p{margin-top:16px;font-size:15.5px;line-height:1.6;color:var(--ink-soft);}
+  .grants-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .grant{background:var(--cream);border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;min-width:0;}
+  .grant-poster{display:block;aspect-ratio:1200/849;background:#fff;border-bottom:1px solid var(--line);}
+  .grant-poster img{display:block;width:100%;height:100%;object-fit:contain;}
+  .grant-body{padding:28px;}
+  .grant h3{font-size:18px;line-height:1.3;}
+  .grant-amount{margin:14px 0 16px;font-size:24px;color:var(--red);}
+  .grant p{margin:0;font-size:13.5px;line-height:1.65;color:var(--ink-soft);}
+  .grant p + p{margin-top:10px;}
+  @media (max-width:880px){ .grants{padding:80px 0;} .grants-grid{grid-template-columns:1fr;} }
+
   /* CERT LOGOS (footer + placeholder) */
   .foot-certs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;}
   .foot-certs img{height:42px;width:auto;object-fit:contain;filter:grayscale(1) opacity(0.75);}
@@ -544,6 +565,51 @@
           <source src="flotapropia.mp4" type="video/mp4">
         </video>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="grants" id="subvenciones">
+  <div class="wrap">
+    <div class="grants-head reveal">
+      <span class="eyebrow">Subvenciones</span>
+      <h2>Proyectos con apoyo público.</h2>
+      <p>Rocheltex, S.L. ha recibido ayudas públicas para los siguientes proyectos.</p>
+    </div>
+    <div class="grants-grid">
+      <article class="grant reveal">
+        <a class="grant-poster" href="img/subvenciones/conselleria-innovacion.jpg" target="_blank" rel="noopener" aria-label="Ver cartel completo: Inversiones Rocheltex 2023">
+          <img src="img/subvenciones/conselleria-innovacion.jpg" alt="Logotipo de la Generalitat Valenciana, Conselleria d’Innovació, Indústria, Comerç i Turisme" width="1323" height="706" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>Inversiones Rocheltex 2023</h3>
+          <div class="grant-amount num">200.000 €</div>
+          <p>Rocheltex, S.L., a través de la línea «Ayudas de la sexta fase de Implantación del Plan Estratégico de la Industria Valenciana para mejorar la Competitividad y la Sostenibilidad de las PYMES Industriales de la Comunitat Valenciana de diversos sectores para el ejercicio 2023», convocada por la Conselleria de Innovación, Industria, Comercio y Turismo, ha recibido una subvención de 200.000 euros para la ejecución del proyecto.</p>
+          <p>Resolución de 7 de julio de 2023 de la directora general de Industria, Energía y Minas (DOGV núm. 9636, 11.07.2023).</p>
+        </div>
+      </article>
+      <article class="grant reveal">
+        <a class="grant-poster" href="img/subvenciones/solar-nextgeneration.webp" target="_blank" rel="noopener" aria-label="Ver cartel completo: Instalación solar para autoconsumo">
+          <img src="img/subvenciones/solar-nextgeneration.webp" alt="Cartel del proyecto de instalación solar, financiado por la Unión Europea, NextGenerationEU, dentro del Plan de Recuperación, Transformación y Resiliencia" width="1200" height="849" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>Instalación solar para autoconsumo</h3>
+          <div class="grant-amount num">155.574 €</div>
+          <p>Proyecto de instalación solar conectada a la red interior de industria, acogido al programa de incentivos ligados al autoconsumo y almacenamiento, con fuentes de energía renovable (Real Decreto 477/2021), en el marco del Plan de Recuperación, Transformación y Resiliencia, financiado por la Unión Europea – NextGenerationEU.</p>
+          <p>Componente C7.I1. Inversión total: 388.935 €.</p>
+        </div>
+      </article>
+      <article class="grant reveal">
+        <a class="grant-poster" href="img/subvenciones/digitaliza-cv-2024.webp" target="_blank" rel="noopener" aria-label="Ver cartel completo: Implantación de un sistema ERP">
+          <img src="img/subvenciones/digitaliza-cv-2024.webp" alt="Cartel del proyecto DIGITALIZA-CV, con ayuda del IVACE y financiado por la Unión Europea" width="1200" height="849" loading="lazy">
+        </a>
+        <div class="grant-body">
+          <h3>Implantación de un sistema ERP</h3>
+          <div class="grant-amount num">15.074,91 €</div>
+          <p>Plan de implantación de sistema ERP enfocado a la introducción en el mercado internacional del sector de la automoción. Proyecto realizado con la ayuda del Instituto Valenciano de Competitividad Empresarial (IVACE), acogido al programa DIGITALIZA-CV, ayudas para proyectos de digitalización de pyme 2024.</p>
+          <p>Cofinanciado por los fondos FEDER, dentro del Programa Operativo FEDER de la Comunitat Valenciana 2021-2027.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
